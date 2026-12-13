@@ -23,6 +23,10 @@ in the Windows security configuration setup.
 Alternatively try the 64bit version `haScreenSav64.SCR`    
 
 
+Update December 13, 2026:   
+Added:  
+ `document/Clausewitz.frt`  
+
 Update October 24, 2026:   
 Added more essential Text in:  
  `document/OswaldSpengler.frt`  
@@ -74,6 +78,8 @@ source/haScreensav64.exe 64bit Version
 ![screenshot2a](document/image/haScrSav04.jpg)  
 
 Examples in German:  
+[Carl von Clausewitz](document/image/haScrSav22.jpg)  
+
 [Oswald Spengler](document/image/haScrSav21.jpg)  
 
 [Lichtenberg](document/image/haScrSav05.jpg)  
